@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Dharun Gowtham S monogram">
+  <rect width="64" height="64" rx="14" fill="#0F172A" />
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="none" stroke="#1E293B" stroke-width="2" />
+  <path d="M18 20h10.5c7.2 0 12 4.6 12 12s-4.8 12-12 12H18V20zm5.5 4.8v14.4h4.7c4.2 0 6.7-2.7 6.7-7.2s-2.5-7.2-6.7-7.2h-4.7z" fill="#F8FAFC" />
+  <circle cx="46.5" cy="39.5" r="4.5" fill="#2563EB" />
+</svg>
